@@ -1,0 +1,6 @@
+41. Find employees earning more than the average salary.
+SELECT * FROM Employee
+    -> WHERE SALARY > (
+    ->   SELECT AVG(SALARY)
+    ->   FROM Employee
+    -> );
